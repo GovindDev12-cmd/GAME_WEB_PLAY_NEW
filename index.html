@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>City Line Runner 3D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="start-screen">
+    <div class="logo">🏃‍♂️ CITY RUNNER</div>
+    <p>Collect coins! Jump, slide, left & right!</p>
+    <button id="play-btn">▶️ START GAME</button>
+  </div>
+
+  <div id="game-ui" style="display: none;">
+    <div id="score-panel">
+      <h2>Score: <span id="score">0</span></h2>
+      <div id="coins-panel">Coins: <span id="coins">0</span></div>
+    </div>
+  </div>
+
+  <div id="mobile-controls" style="display: none;">
+    <button id="left-btn">⬅️</button>
+    <button id="jump-btn">⬆️ JUMP</button>
+    <button id="slide-btn">⬇️ SLIDE</button>
+    <button id="right-btn">➡️</button>
+  </div>
+
+  <div id="game-container"></div>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
